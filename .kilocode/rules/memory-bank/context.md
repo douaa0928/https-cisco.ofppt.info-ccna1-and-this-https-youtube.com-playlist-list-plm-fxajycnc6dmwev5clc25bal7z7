@@ -85,3 +85,4 @@ export async function GET() {
 | Date | Changes |
 |------|---------|
 | Initial | Template created with base setup |
+| 2026-02-27 | Built CCNA1 Quest - full educational game in French with 10 modules, 50+ questions, Packet Tracer simulator, achievements system |
